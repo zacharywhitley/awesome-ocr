@@ -228,6 +228,7 @@
 - [nemotron-ocr-v1](https://build.nvidia.com/nvidia/nemotron-ocr-v1)
 - [GLM-OCR](https://github.com/zai-org/GLM-OCR)
 - [olmocr](https://github.com/allenai/olmocr)
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Apache-2.0 Python library that reads PDFs, scans and Office files with a vision model and returns Markdown, tables or schema fields, each value with its page and bounding box.
 - [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) ([paper:2026](https://arxiv.org/abs/2606.23050)) - Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
 - [texify](https://github.com/VikParuchuri/texify) - OCR model for math that outputs LaTeX and markdown.
 - [DAVAR-lab-OCR](https://github.com/hikopensource/davar-lab-ocr)
