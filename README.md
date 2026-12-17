@@ -332,6 +332,7 @@ A curated list of resources dedicated to scene text localization and recognition
 - [ocrolus](https://www.ocrolus.com/)
 - [Butler Labs](https://www.butlerlabs.ai/)
 - [Mistral OCR 4](https://docs.mistral.ai/models/model-cards/ocr-4-0)
+- [Image to Text OCR (Apify Actor)](https://apify.com/tidytools/image-to-text-ocr) - Paid hosted OCR API that turns receipts, screenshots and document photos into plain text or Markdown; multilingual including CJK.
 
 ## File formats and tools
 - [nw-page-editor](https://github.com/mauvilsa/nw-page-editor) - Simple app for visual editing of Page XML files
