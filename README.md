@@ -378,6 +378,7 @@ A curated list of resources dedicated to scene text localization and recognition
 - [TedEval](https://github.com/clovaai/TedEval)
 - [clovaai/deep-text-recognition-benchmark](https://github.com/clovaai/deep-text-recognition-benchmark) - Text recognition (optical character recognition) with deep learning methods.
 - [dinglehopper](https://github.com/qurator-spk/dinglehopper) - dinglehopper is an OCR evaluation tool and reads ALTO, PAGE and text files.
+- [inkproof](https://github.com/nazeeh111/inkproof) - Local-first OCR audit research preview (Apache-2.0) that tests extracted upright printed numerals against source page pixels using pixel counterfactuals.
 - [CLEval](https://github.com/clovaai/CLEval)
 
 ## misc
