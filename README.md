@@ -324,6 +324,7 @@ A curated list of resources dedicated to scene text localization and recognition
 - [Konfuzio](https://konfuzio.com/en/)
 
 ## Cloud based OCR Engines (SaaS)
+* [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web tool that extracts tables from images, receipts, and scanned PDFs into structured Excel (.xlsx) and CSV spreadsheets.
 - [thehive.ai](https://thehive.ai/hive-ocr-solutions)
 - [impira](https://www.impira.com/try/smarter-ocr)
 - [AWS Textract](https://aws.amazon.com/textract/)
