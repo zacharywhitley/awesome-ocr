@@ -60,6 +60,7 @@
 - [DALAI-project/Document_segmentation](https://github.com/DALAI-project/Document_segmentation)
 - [DocSAM](https://github.com/xhli-git/DocSAM)
 - [ppu-doclayout](https://github.com/PT-Perkasa-Pilar-Utama/ppu-doclayout)
+- [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) - Apache-2.0 25-class document layout analysis and reading-order model on ONNX Runtime, OpenVINO, PaddlePaddle, and Rust with box-level parity across CPUs and GPUs (by [OmniDoc](https://omnidoc.top/)).
 - [sfdla-DLAdapter](https://github.com/s3setewe/sfdla-DLAdapter)
   
 ### Form Segmentation
