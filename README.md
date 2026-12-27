@@ -332,6 +332,7 @@ A curated list of resources dedicated to scene text localization and recognition
 - [ocrolus](https://www.ocrolus.com/)
 - [Butler Labs](https://www.butlerlabs.ai/)
 - [Mistral OCR 4](https://docs.mistral.ai/models/model-cards/ocr-4-0)
+- [MangaTranslate](https://www.mangatranslate.com/developers/) - Cloud manga and comic OCR & translation API/MCP (vertical/outlined text recognition across 30 source and 100+ target languages)
 
 ## File formats and tools
 - [nw-page-editor](https://github.com/mauvilsa/nw-page-editor) - Simple app for visual editing of Page XML files
