@@ -332,6 +332,7 @@ A curated list of resources dedicated to scene text localization and recognition
 - [ocrolus](https://www.ocrolus.com/)
 - [Butler Labs](https://www.butlerlabs.ai/)
 - [Mistral OCR 4](https://docs.mistral.ai/models/model-cards/ocr-4-0)
+- [Juntak Labs](https://juntaklabs.com/en/developers) - Document parsing, structured extraction with deterministic arithmetic verification, binder splitting, lossless HWPX/PDF form filling, contract revision diff, and fake-redaction audit API with cell bounding boxes.
 
 ## File formats and tools
 - [nw-page-editor](https://github.com/mauvilsa/nw-page-editor) - Simple app for visual editing of Page XML files
@@ -340,6 +341,7 @@ A curated list of resources dedicated to scene text localization and recognition
 - [PageXML](https://github.com/PRImA-Research-Lab/PAGE-XML)
 - [ocr-fileformat](https://github.com/UB-Mannheim/ocr-fileformat) - Validate and transform various OCR file formats
 - [hocr-tools](https://github.com/tmbdev/hocr-tools) - Tools for manipulating and evaluating the hOCR format for representing multi-lingual OCR results by embedding them into HTML.
+- [juntak-bbox-viewer](https://github.com/juntak45/juntak-api-starter/tree/main/ui-kit) - MIT-licensed, zero-dependency Vanilla JS and React SVG viewer for inspecting OCR/parser bounding boxes over rendered page images with zoom, keyboard navigation, and low-confidence review filtering.
 
 ## Datasets
 - http://www.iapr-tc11.org/mediawiki/index.php/Datasets_List
